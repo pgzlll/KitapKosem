@@ -47,18 +47,3 @@ Kitabın açıklamasının, ortalama yıldız puanının ve kullanıcı yorumlar
 
 ---
 
-## Kurulum ve Çalıştırma
-
-### 1. Ön Koşullar
-Projeyi yerel ortamda çalıştırmak için aşağıdaki araçların kurulu olması gerekir:
-* **JDK** (Java Development Kit — projenizle uyumlu sürüm, örn. JDK 17 veya 21)
-* **MySQL Server** (8.x veya uyumlu sürüm) ve **MySQL JDBC Driver** (`mysql-connector-j`)
-* **Apache Tomcat** (Servlet/JSP konteyneri)
-* **IDE (İsteğe Bağlı):** Eclipse IDE for Enterprise Java and Web Developers
-
-### 2. Depoyu Klonlama
-Projeyi yerel makinenize indirin ve proje dizinine geçin:
-
-```bash
-git clone [https://github.com/pgzlll/KitapKosem.git](https://github.com/pgzlll/KitapKosem.git)
-cd KitapKosem
